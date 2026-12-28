@@ -32,10 +32,10 @@ A full-stack **SAP Cloud Application Programming Model (CAP)** and **SAP Fiori E
 ## Screenshots
 
 ### List Report — Sales Orders Overview
-![List Report](docs/list-report.png)
+![List Report](docs/List Report.png)
 
 ### Object Page — Line Items & Custom Actions
-![Object Page](docs/object-page.png)
+![Object Page](docs/Object Page.png)
 
 ---
 
