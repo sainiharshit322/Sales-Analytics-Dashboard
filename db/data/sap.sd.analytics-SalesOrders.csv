@@ -1,0 +1,3 @@
+ID,customerID,orderDate,currency_code,status
+SO00000001,CUST100,2026-12-01,USD,Open
+SO00000002,CUST200,2026-12-05,USD,Approved
